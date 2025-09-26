@@ -1,0 +1,7 @@
+<apex:page standardController="Contact" renderAs="pdf">
+    <apex:sectionHeader title="Contact Information" />
+    
+    <apex:pageBlock>
+        <apex:detail subject="{!Contact}" relatedList="false"/>
+    </apex:pageBlock>  
+</apex:page>
